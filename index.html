@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-width=1.0">
+    <title>Gamificación Digital en Salud | Pitch Pitch Deck</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap');
+
+        :root {
+            --hook-bg: #FFE5E5;
+            --hook-text: #8B0000;
+            --interest-bg: #E6F3FF;
+            --interest-text: #003366;
+            --desire-bg: #F0FAF5;
+            --desire-text: #004D26;
+            --action-bg: #FFF9E6;
+            --action-text: #805500;
+            --close-bg: #2C3E50;
+            --close-text: #FFFFFF;
+            --accent: #E74C3C;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        section {
+            min-height: 100vh;
+            padding: 5rem 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+        }
+
+        h1 { font-size: 3.5rem; font-weight: 900; margin-bottom: 1rem; line-height: 1.1; }
+        h2 { font-size: 2.5rem; font-weight: 700; margin-bottom: 1.5rem; }
+        h3 { font-size: 1.5rem; font-weight: 400; margin-bottom: 2rem; }
+        p { font-size: 1.2rem; margin-bottom: 1.5rem; max-width: 800px; margin-left: auto; margin-right: auto; }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.6);
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+        
+        .card:hover { transform: translateY(-5px); }
+
+        .emoji { font-size: 3rem; margin-bottom: 1rem; display: block; }
+        .tagline { display: inline-block; padding: 0.5rem 1rem; border-radius: 50px; font-weight: bold; margin-bottom: 2rem; }
+
+        /* Fases AIDA */
+        #hook { background-color: var(--hook-bg); color: var(--hook-text); }
+        #interest { background-color: var(--interest-bg); color: var(--interest-text); }
+        #desire { background-color: var(--desire-bg); color: var(--desire-text); }
+        #action { background-color: var(--action-bg); color: var(--action-text); }
+        #close { background-color: var(--close-bg); color: var(--close-text); }
+
+        #hook h1 { color: var(--accent); }
+        .interest-tag { background-color: #003366; color: white; }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: white;
+            padding: 1rem 2.5rem;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            margin-top: 2rem;
+            transition: background 0.3s ease;
+        }
+        .btn:hover { background-color: #C0392B; }
+        
+        footer { margin-top: 3rem; font-size: 0.9rem; opacity: 0.7; }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            h2 { font-size: 2rem; }
+            section { padding: 4rem 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HOOK: Atención -->
+    <section id="hook">
+        <div class="container">
+            <span class="emoji">🚨</span>
+            <h1>La bomba de tiempo silenciosa</h1>
+            <h3>El riesgo de salud futura en jóvenes está creciendo.</h3>
+            <p>A pesar de tener más información que nunca, los adultos jóvenes enfrentan un dolor real: <strong>falta de motivación y constancia</strong> para mantener hábitos de ejercicio, alimentación y autocuidado preventivo.</p>
+            <div class="grid-3">
+                <div class="card">
+                    <span class="emoji">📉</span>
+                    <p>Bajo interés en prevención</p>
+                </div>
+                <div class="card">
+                    <span class="emoji">📱</span>
+                    <p>Pérdida de interés en apps tradicionales</p>
+                </div>
+                <div class="card">
+                    <span class="emoji">⚠️</span>
+                    <p>Riesgo de enfermedades a largo plazo</p>
+                </div>
+            </div>
+            <p style="margin-top: 3rem; font-size: 0.9rem;">⏬ Haz scroll para descubrir la solución</p>
+        </div>
+    </section>
+
+    <!-- INTEREST: Interés -->
+    <section id="interest">
+        <div class="container">
+            <span class="tagline interest-tag">Transformando la salud en un reto que inspira</span>
+            <h2>Gamificación Digital</h2>
+            <p>Hacer que cuidarse sea tan motivador como un videojuego. Dirigido a jóvenes adultos (18-35) listos para mejorar su bienestar mediante experiencias digitales interactivas.</p>
+            <div class="grid-3">
+                <div class="card">
+                    <span class="emoji">⌚</span>
+                    <h4>Conexión Fluida</h4>
+                    <p>Integra tu smartwatch y registra actividad diaria.</p>
+                </div>
+                <div class="card">
+                    <span class="emoji">🎯</span>
+                    <h4>Misiones Reales</h4>
+                    <p>Gana puntos y sube de nivel por hábitos saludables.</p>
+                </div>
+                <div class="card">
+                    <span class="emoji">📊</span>
+                    <h4>Feedback Instantáneo</h4>
+                    <p>Sigue tu progreso en tiempo real y celebra victorias.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DESIRE: Deseo -->
+    <section id="desire">
+        <div class="container">
+            <h2>¿Por qué somos diferentes?</h2>
+            <p>No somos solo un contador de pasos. Nuestra barrera de entrada es un <strong>motor propietario de cambio conductual</strong> que cruza psicología y tecnología punta.</p>
+            <div class="grid-3">
+                <div class="card">
+                    <span class="emoji">🧠</span>
+                    <h4>Personalización con IA</h4>
+                    <p>Modelos generativos (OpenAI) adaptan dinámicamente retos y recompensas para evitar el abandono.</p>
+                </div>
+                <div class="card">
+                    <span class="emoji">🔬</span>
+                    <h4>Ciencia de Datos</h4>
+                    <p>Analítica conductual y Machine Learning (TensorFlow) garantizan adherencia a largo plazo.</p>
+                </div>
+                <div class="card">
+                    <span class="emoji">🤝</span>
+                    <h4>Soporte Social</h4>
+                    <p>Comunidad activa, desafíos colaborativos y 'accountability'. Superamos a Zombies, Run! y MyFitnessPal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACTION: Acción -->
+    <section id="action">
+        <div class="container">
+            <h2>El Momento es Ahora</h2>
+            <p>Nos dirigimos a un TAM gigante: el <strong>mercado global de aplicaciones de salud digital</strong>. Nuestro SOM son jóvenes digitalmente activos en mercados hispanohablantes buscando prevención.</p>
+            <div class="grid-3">
+                <div class="card">
+                    <span class="emoji">🚀</span>
+                    <h4>Validación</h4>
+                    <p>La tecnología base (React Native, Node.js, AWS) ya es escalable.</p>
+                </div>
+                <div class="card">
+                    <span class="emoji">💼</span>
+                    <h4>Buscamos</h4>
+                    <p>Aliados estratégicos y clientes para escalar nuestro modelo de negocio preventivo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CLOSE: Cierre -->
+    <section id="close">
+        <div class="container">
+            <span class="emoji">🏆</span>
+            <h2>Invertir en prevención hoy,<br>es salvar vidas mañana.</h2>
+            <p>Construyamos el juego donde ganar significa vivir mejor.</p>
+            <a href="#" class="btn">Iniciemos la partida</a>
+            
+            <footer>
+                <p>Presentado por: <strong>CESAR ALEJANDRO NUÑEZ CARRANZA</strong><br>Estudiante y Creador del Proyecto</p>
+            </footer>
+        </div>
+    </section>
+
+</body>
+</html>
